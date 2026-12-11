@@ -1,0 +1,6 @@
+interface:
+  display_name: "固定 PR 提交流程"
+  short_description: "拆分变更、验证与独立评审，提交 PR 并跟进 CI、审批和合并状态"
+  default_prompt: "使用 $pr-submit-workflow 按固定流程整理当前代码变更、验证并准备或提交 PR。"
+policy:
+  allow_implicit_invocation: true
