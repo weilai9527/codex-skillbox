@@ -1,0 +1,7 @@
+# 本仓库已修改显示名称、描述和默认提示语。
+interface:
+  display_name: "窗口与桌面截图"
+  short_description: "按需截取桌面、应用窗口或指定区域，可临时检查或保存为图片"
+  icon_small: "./assets/screenshot-small.svg"
+  icon_large: "./assets/screenshot.png"
+  default_prompt: "请用 $screenshot 截取我指定的窗口或区域，按要求保存并提供结果。"
